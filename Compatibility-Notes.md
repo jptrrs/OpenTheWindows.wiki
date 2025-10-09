@@ -18,7 +18,7 @@ We did something to comply with these mods:
 
 _Light passing through skylights, transparent roofs and glass walls will also suffer a 10% level reduction, just like with the windows (you can change this on the mod's option panel)._
 
-# Known issues
+# Known Issues
 There are issues when running these mods alongside *Open The Windows* and we can't solve it on our end (or we're still working on it, and if that's the case it will be noted):
 
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): For some reason, there is only line of sight through one side of the small windows. Larger ones seem to be alright. Its up to them to fix it!
