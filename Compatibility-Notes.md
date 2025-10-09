@@ -10,7 +10,7 @@ We did something to comply with these mods:
   * For Dubs Skylights, *glass* replaces *glass panes* and the *smelt glass* recipe is removed (this means you no longer need [Dubs Skylights Glass+Lights Patch](steamcommunity.com/sharedfiles/filedetails/?id=1610803364)).
   * For Raise the Roof, *glass* replaces Synthread to build transparent roofs.
 * [Just Glass](https://steamcommunity.com/sharedfiles/filedetails/?id=2045368641): Same as *Glass+Lights*, except no reinforced glass.
-* [Locks](https://steamcommunity.com/sharedfiles/filedetails/?id=1157085076)** was patched for compatibility.
+* [Locks](https://steamcommunity.com/sharedfiles/filedetails/?id=1157085076) was patched for compatibility.
 * [Nature is Beautiful [1.0]](steamcommunity.com/sharedfiles/filedetails/?id=1530259312), [Nature is Beautiful [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=2039219077): If one of them is present, the windows will calculate their beauty by summing up the beauty on their field of view. The pawn's sensitivity to beauty will be reduced to compensate (you can change this on the mod's option panel).
 * [Raise The Roof](https://steamcommunity.com/sharedfiles/filedetails/?id=1776143665): Building both transparent roofs will require the *Glassworks* research.This means *Transparent Roofs* will only be possible after the windows. Also, if one of the glass mods is present, *glass* will replace Synthread to build them.
 * [ReBuild: Doors and Corners](https://steamcommunity.com/workshop/filedetails/?id=3262718980): Windows will require their glass material to build, but the glass-producing recipes will require Glassworks research. The illuminated areas from windows and glass walls won't interfere with each other and retain their distinct effects.
