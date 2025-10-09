@@ -1,7 +1,7 @@
 # Integrated
 We did something to comply with these mods:
 
-* [Beautiful Outdoors](steamcommunity.com/sharedfiles/filedetails/?id=2011794898): same as *Nature is Beautiful*
+* [Beautiful Outdoors](https://steamcommunity.com/sharedfiles/filedetails/?id=2011794898): same as *Nature is Beautiful*
 * [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369): If present, Windows gain a "close on emergency" command, that sets them to be closed whenever the alarm is turned on. Very useful reacting to raids!
 * [Blueprints](https://steamcommunity.com/sharedfiles/filedetails/?id=708455313) was patched for compatibility.
 * [Dubs Skylights](steamcommunity.com/sharedfiles/filedetails/?id=833899765): The windows will require *glass panes*. The skylights and the smelt glass recipe will require the *Glassworks* research (except if also using Maaxar's [Dubs Skylights Glass+Lights Patch](steamcommunity.com/sharedfiles/filedetails/?id=1610803364) and [Glass+Lights](steamcommunity.com/sharedfiles/filedetails/?id=826153738)). Skylights cost increased.
